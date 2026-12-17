@@ -1,0 +1,21 @@
+name: COderco custom action
+
+
+description: Greets someone with a message
+
+
+inputs:
+  who-to-greet:
+    description: 'Who to greet'
+    required: true
+    default: 'Hello'
+
+outputs:
+  time:
+    description: 'The time we greeted you'
+
+
+runs:
+  using: node20
+  main: dist/index.js
+  
